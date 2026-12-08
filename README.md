@@ -27,3 +27,5 @@ npx github:GladysAssistant/integration-store .
 ```
 
 Runtime dependency: the Gladys integration SDK only. Licence: Apache-2.0.
+
+Insteon and its logo are trademarks of Insteon Technologies, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Insteon Technologies, Inc.

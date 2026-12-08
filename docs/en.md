@@ -118,3 +118,5 @@ known yet). 120 events per minute at most.
 The protocol of the hub and the product database come from
 [pyinsteon](https://github.com/pyinsteon/pyinsteon) (MIT, Tom Harris), see
 `THIRD_PARTY_NOTICES.md`.
+
+Insteon and its logo are trademarks of Insteon Technologies, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Insteon Technologies, Inc.

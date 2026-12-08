@@ -61,6 +61,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.insteon.com/pages/terms-and-conditions (Intellectual Property Rights) says all trademarks, service marks, graphics and logos belong to Insteon or its licensors and that using the Services grants no right or license to reproduce or otherwise use any of Insteon's trademarks; no brand or press page found; no logo, notice kept; holder read in the same terms: Insteon Technologies, Inc.
+
 - **Hub 2245 only, over HTTP**: the brief excludes USB and serial; the Hub
   2242 (raw TCP 9761) is rare and not ported.
 - **Own client, no dependency**: no maintained Insteon client on npm under a

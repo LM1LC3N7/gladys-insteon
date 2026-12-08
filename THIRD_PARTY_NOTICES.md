@@ -70,3 +70,5 @@ SOFTWARE.
 
 `src/publisher.js` comes from <https://github.com/LM1LC3N7/gladys-velbus>
 (Apache License 2.0, same author as this integration).
+
+Insteon and its logo are trademarks of Insteon Technologies, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Insteon Technologies, Inc.
